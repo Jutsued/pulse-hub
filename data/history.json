@@ -509,5 +509,31 @@
   "cnnFearGreed": 28.8,
   "cryptoFearGreed": 12,
   "gdeltTone": -0.92
+ },
+ {
+  "date": "2026-12-02",
+  "pulse": 47.5,
+  "pulseParts": {
+   "momentum": 26.5,
+   "volatility": 66,
+   "breadth": 63.3,
+   "news": 51,
+   "cnn": 30.8
+  },
+  "sentiment": {
+   "News Channels": -0.017,
+   "Advisors & Analysts": 0.029,
+   "Press Releases": -0.029,
+   "Global Events": -0.181,
+   "City (NYC)": -0.134,
+   "Global News (GDELT)": -0.083
+  },
+  "spx": 7404.2,
+  "nasdaq": 24800.05,
+  "vix": 19.81,
+  "tenYear": null,
+  "cnnFearGreed": 30.8,
+  "cryptoFearGreed": 12,
+  "gdeltTone": null
  }
 ]
