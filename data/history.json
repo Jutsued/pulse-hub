@@ -1074,21 +1074,20 @@
  },
  {
   "date": "2026-12-25",
-  "pulse": 67.7,
+  "pulse": 66.8,
   "pulseParts": {
    "momentum": 53.4,
    "volatility": 87.7,
    "breadth": 80,
-   "news": 63.1,
+   "news": 58.8,
    "cnn": 54.3
   },
   "sentiment": {
-   "News Channels": 0.049,
-   "Advisors & Analysts": 0.108,
-   "Press Releases": -0.055,
-   "Global Events": -0.089,
-   "City (NYC)": -0.209,
-   "Global News (GDELT)": -0.073
+   "News Channels": 0.046,
+   "Advisors & Analysts": 0.06,
+   "Press Releases": -0.036,
+   "Global Events": -0.182,
+   "City (NYC)": -0.149
   },
   "spx": 7430.93,
   "nasdaq": 25187.15,
@@ -1096,6 +1095,6 @@
   "tenYear": 5.04,
   "cnnFearGreed": 54.3,
   "cryptoFearGreed": 15,
-  "gdeltTone": -0.9
+  "gdeltTone": -1.13
  }
 ]
