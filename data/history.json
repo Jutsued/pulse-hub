@@ -1176,27 +1176,26 @@
  },
  {
   "date": "2026-12-29",
-  "pulse": 48.4,
+  "pulse": 47.5,
   "pulseParts": {
-   "momentum": 52.7,
-   "volatility": 85.1,
-   "breadth": 23.3,
-   "news": 28.7,
-   "cnn": 52.3
+   "momentum": 48.6,
+   "volatility": 82.5,
+   "breadth": 16.7,
+   "news": 40.7,
+   "cnn": 48.9
   },
   "sentiment": {
-   "News Channels": -0.126,
-   "Advisors & Analysts": -0.129,
-   "Press Releases": -0.064,
-   "Global Events": -0.269,
-   "City (NYC)": -0.158,
-   "Global News (GDELT)": -0.142
+   "News Channels": -0.082,
+   "Advisors & Analysts": -0.03,
+   "Press Releases": -0.03,
+   "Global Events": -0.257,
+   "City (NYC)": -0.17
   },
-  "spx": 7418.97,
-  "nasdaq": 25090.63,
-  "vix": 15.43,
+  "spx": 7383.23,
+  "nasdaq": 24925.47,
+  "vix": 16.02,
   "tenYear": 5.04,
-  "cnnFearGreed": 52.3,
+  "cnnFearGreed": 48.9,
   "cryptoFearGreed": 12,
   "gdeltTone": null
  }
