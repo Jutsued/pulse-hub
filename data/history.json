@@ -1251,28 +1251,27 @@
  },
  {
   "date": "2027-01-01",
-  "pulse": 45.9,
+  "pulse": 46,
   "pulseParts": {
    "momentum": 34.8,
    "volatility": 75.3,
    "breadth": 33.3,
-   "news": 45.4,
-   "cnn": 40.8
+   "news": 46,
+   "cnn": 40.7
   },
   "sentiment": {
-   "News Channels": -0.098,
-   "Advisors & Analysts": 0.043,
-   "Press Releases": -0.048,
-   "Global Events": -0.252,
-   "City (NYC)": -0.15,
-   "Global News (GDELT)": -0.04
+   "News Channels": -0.071,
+   "Advisors & Analysts": 0.023,
+   "Press Releases": -0.056,
+   "Global Events": -0.247,
+   "City (NYC)": -0.134
   },
   "spx": 7265.61,
   "nasdaq": 24493.17,
   "vix": 17.69,
   "tenYear": null,
-  "cnnFearGreed": 40.8,
+  "cnnFearGreed": 40.7,
   "cryptoFearGreed": 19,
-  "gdeltTone": -0.96
+  "gdeltTone": null
  }
 ]
